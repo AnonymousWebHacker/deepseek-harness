@@ -2,6 +2,17 @@
 
 English | [中文](README.zh.md)
 
+<p align="center">
+  <a href="https://github.com/deepseek-ai/deepseek-harness/releases"><img src="https://img.shields.io/github/v/release/deepseek-ai/deepseek-harness?display_name=tag&style=flat-square&label=release" alt="Latest release"></a>
+  <a href="https://github.com/deepseek-ai/deepseek-harness/stargazers"><img src="https://img.shields.io/github/stars/deepseek-ai/deepseek-harness?style=flat-square" alt="GitHub stars"></a>
+  <a href="https://github.com/deepseek-ai/deepseek-harness/forks"><img src="https://img.shields.io/github/forks/deepseek-ai/deepseek-harness?style=flat-square" alt="GitHub forks"></a>
+  <a href="https://github.com/deepseek-ai/deepseek-harness/issues"><img src="https://img.shields.io/github/issues/deepseek-ai/deepseek-harness?style=flat-square&label=issues" alt="Open issues"></a>
+  <a href="https://github.com/deepseek-ai/deepseek-harness/pulls"><img src="https://img.shields.io/github/issues-pr/deepseek-ai/deepseek-harness?style=flat-square&label=pull%20requests" alt="Open pull requests"></a>
+  <a href="https://github.com/deepseek-ai/deepseek-harness"><img src="https://img.shields.io/github/license/deepseek-ai/deepseek-harness?style=flat-square" alt="License"></a>
+  <img src="https://img.shields.io/github/languages/top/deepseek-ai/deepseek-harness?style=flat-square" alt="Top language">
+  <a href="https://github.com/deepseek-ai/deepseek-harness/commits"><img src="https://img.shields.io/github/last-commit/deepseek-ai/deepseek-harness?style=flat-square" alt="Last commit"></a>
+</p>
+
 DeepSeek Harness (`dsh`) is an open-source agent harness developed by [DeepSeek AI](https://deepseek.com).
 
 It is built on an **everything-is-a-plugin** architecture and powered by [Cordis](https://github.com/cordiverse/cordis), whose design is described in [_A Programming Paradigm for Spatiotemporal Composability_](https://arxiv.org/abs/2608.25512).
